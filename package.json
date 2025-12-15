@@ -1,0 +1,41 @@
+{
+  "name": "@TC023/component_test",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000c\u0000o\u0000m\u0000p\u0000o\u0000n\u0000e\u0000n\u0000t\u0000_\u0000t\u0000e\u0000s\u0000t\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TC023/component_test.git"
+  },
+  "keywords": [],
+  "author": "@TC023",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TC023/component_test/issues"
+  },
+  "homepage": "https://github.com/TC023/component_test#readme",
+  "dependencies": {
+    "react": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "storybook": "^10.1.8",
+    "@storybook/react-webpack5": "^10.1.8",
+    "@storybook/addon-webpack5-compiler-swc": "^4.0.2",
+    "@storybook/addon-a11y": "^10.1.8",
+    "@storybook/addon-docs": "^10.1.8",
+    "@storybook/addon-onboarding": "^10.1.8"
+  },
+  "peerDependencies": {
+    "react": "^19.2.3"
+  },
+  "readme": "./README.md",
+  "publishConfig": {
+    "access": "public"
+  }
+}
